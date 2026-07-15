@@ -12,3 +12,4 @@ Dizayn (Canva)
 Futbol ⚽
 📫 Men bilan bogʻlanish
 GitHub orqali xabar qoldiring!
+igucu8fvu8cv
